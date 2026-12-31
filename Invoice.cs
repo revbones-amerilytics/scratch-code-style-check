@@ -1,7 +1,6 @@
-namespace Shop
+namespace Shop;
+
+public class Invoice
 {
-    public class Invoice
-    {
-        public int Number { get; set; }
-    }
+    public int Number { get; set; }
 }
